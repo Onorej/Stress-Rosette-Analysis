@@ -1,10 +1,9 @@
 # 2D Stress and Strain rosette analysis
 
-**Live application:** `https://onorej.github.io/Stress-Rosette-Analysis/'
+**Live application:** https://onorej.github.io/Stress-Rosette-Analysis/
 
 ## What it does
-
-| Requirement |
+| Requirement | Location |
 |---|---|
 | Principal stresses and directions, maximum in-plane shear, stresses on any plane | **2D stress** tab |
 | Interactive Mohr's circle and rotated stress element | **2D stress** tab: use the sliders, or drag point N or the x′ arrow |
