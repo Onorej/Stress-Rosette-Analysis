@@ -1,8 +1,6 @@
-# Stress and rosette analyser
+# 2D Stress and Strain rosette analysis
 
-An interactive web application for two-dimensional stress analysis and strain rosette analysis, written for EMT 5203 Experimental Stress Analysis.
-
-**Live application:** `https://YOUR-USERNAME.github.io/stress-rosette-app/` (replace after deploying)
+**Live application:** `https://github.com/Onorej/Stress-Rosette-Analysis` (replace after deploying)
 
 ## What it does
 
