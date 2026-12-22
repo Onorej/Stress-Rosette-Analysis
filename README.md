@@ -1,10 +1,10 @@
 # 2D Stress and Strain rosette analysis
 
-**Live application:** `https://github.com/Onorej/Stress-Rosette-Analysis` (replace after deploying)
+**Live application:** `https://onorej.github.io/Stress-Rosette-Analysis/'
 
 ## What it does
 
-| Part of the brief | Where it is |
+| Requirement |
 |---|---|
 | Principal stresses and directions, maximum in-plane shear, stresses on any plane | **2D stress** tab |
 | Interactive Mohr's circle and rotated stress element | **2D stress** tab: use the sliders, or drag point N or the x′ arrow |
@@ -68,8 +68,6 @@ R  = √[ ((σx − σy)/2)² + τxy² ]
 τmax (absolute, σ3 = 0) = max(|σ1|, |σ2|, |σ1 − σ2|)/2
 ```
 
-`atan2` is used instead of `atan` because it keeps the quadrant. θp1 therefore always belongs to σ1, and σx = σy does not cause a division by zero.
-
 ### Strain rosettes
 
 Each gauge measures ε(θ) = εx cos²θ + εy sin²θ + γxy sin θ cos θ. Solving the three gauge equations gives:
@@ -85,8 +83,6 @@ Delta:        εx = εa    εy = (2εb + 2εc − εa)/3    γxy = 2(εb − εc
 ```
 
 ## Validation
-
-The expected values are typed in from the hand calculations and are not produced by the code. They are rounded to three decimals, so a difference of up to 0.001 is accepted.
 
 ### S1. Tension, compression and shear
 
@@ -240,7 +236,3 @@ Checks the 60° equations and a second material.
 ## Limits on inputs
 
 E must be greater than 0, and ν must be above −1 and at most 0.5. The stress unit selector only changes the label and does not convert values.
-
-## Use of AI
-
-This application was developed with AI assistance (Claude), as the brief permits.
