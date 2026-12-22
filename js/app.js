@@ -183,7 +183,6 @@
         <div><strong>Hand calculation</strong><p class="soft">${sub(c.why)}</p><ol>${c.hand.map((h) => `<li>${sub(h)}</li>`).join("")}</ol></div>
         <div class="scroll"><table><thead><tr><th>Quantity</th><th>Hand</th><th>App</th><th>Diff.</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></article>`;
     }).join("");
-    $("verdict").innerHTML = `<span class="${good === total ? "pass" : "fail"}">${good} of ${total} results match</span> across ${CASES.length} cases`;
   }
 
   function render() { renderStress(); renderRosette(); save(); }
